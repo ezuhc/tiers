@@ -206,7 +206,7 @@ footer{padding:34px 0 44px;color:#71809b;text-align:center;font-size:12px}
     <div>
       <div class="eyebrow">Season <span id="season">1</span> competitive ladder</div>
       <h1 id="heroTitle">Overall Rankings</h1>
-      <p id="heroSub">Players ranked by peak-tier points across every PvP mode.</p>
+      <p id="heroSub">Players ranked by current-tier points across every PvP mode.</p>
       <div class="meta">
         <span class="chip" id="updated">Updating…</span>
         <span class="chip" id="versionChip">Java 1.21+</span>
@@ -421,7 +421,7 @@ function render(){
   $('#heroTitle').textContent = g ? `${g.displayName} Rankings` : 'Overall Rankings';
   $('#heroSub').textContent = g
     ? 'Players grouped into tiers for this mode. Higher tiers sit in the left columns.'
-    : 'Players ranked by peak-tier points across every PvP mode.';
+    : 'Players ranked by current-tier points across every PvP mode.';
   $('#listTitle').textContent = g ? `${g.displayName} tiers` : 'Global leaderboard';
   $('#listSub').textContent = g
     ? 'Grouped by current tier, best records first inside each tier.'
@@ -537,7 +537,7 @@ function openInfo(){
     <div class="infobody">
       <p>There is no tier testing and no waiting for a tester. You earn your tier by playing ranked duels in each kit.</p>
       <p>Every mode has its own ladder, from <b>LT6</b> up to <b>HT1</b>. Win to climb, lose and you can drop. Your best tier ever in a mode is saved as your <b>peak</b>.</p>
-      <p>Overall points come from peak tiers across all modes, so a strong all-round player ranks above a one-mode specialist. Gamemode pages group players into Tier 1 to Tier 6 columns by their <b>current</b> tier.</p>
+      <p>Overall points come from current tiers across all modes, matching the in-server /ranked top leaderboard, so a strong all-round player ranks above a one-mode specialist. Gamemode pages group players into Tier 1 to Tier 6 columns by their <b>current</b> tier.</p>
       <p>Rankings update automatically from the server every few minutes. Join at <b>${SERVER_IP}</b> and queue ranked duels to get placed.</p>
       ${rows ? `<table><tr><th>Tier</th><th>Column</th><th>Band</th></tr>${rows}</table>` : ''}
     </div>`;
